@@ -251,7 +251,7 @@ dependencies = [
 
 [[package]]
 name = "svetra"
-version = "0.8.7"
+version = "0.8.8"
 dependencies = [
  "saphyr",
  "serde_json",
